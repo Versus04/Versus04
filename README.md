@@ -1,62 +1,101 @@
+<a href="https://shubhambind.website">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/hero-night.webp">
+    <img src="art/hero-day.webp" width="100%" alt="Hey, I'm Shubham. A cottage on a floating pixel island, with a dotted path to an island for each of my projects.">
+  </picture>
+</a>
 
-# Hey there, I'm Shubham 👋
+I'm a backend developer in India. I build the parts of software most people never see: the databases, the APIs and the infrastructure that keeps everything running. I'm open to new opportunities.
 
-> Backend · Android · Systems — Building things that run fast and scale.
+**[Explore the islands](https://shubhambind.website)**&nbsp;&nbsp;&nbsp; **[Email me](mailto:shubhambind2004@gmail.com)**&nbsp;&nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/shubham-bind-607404248)**
 
-![India](https://img.shields.io/badge/📍%20India-1F4E79?style=flat)
-![Open to Opportunities](https://img.shields.io/badge/Open%20to%20Opportunities-1e4620?style=flat&color=1e4620)
-![Certifications](https://img.shields.io/badge/AWS%20CLF--02%20·%20Azure%20AI--900-0b3d3a?style=flat&color=0b3d3a)
+<br>
 
----
+<a href="https://github.com/Versus04/Tandem">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/tandem-night.webp">
+    <img src="art/tandem-day.webp" align="right" width="36%" alt="A computer on a small floating island, with a helper robot beside it">
+  </picture>
+</a>
 
-## 🧑‍💻 About me
+### [Tandem](https://github.com/Versus04/Tandem)
 
-- 🔭 Currently building **SkillSwap** — a peer-learning platform
-- 🌱 Deepening expertise in **Dependency Injection & Hilt**
-- ⚡ Interests in **distributed systems & concurrent programming**
-- 💬 Ask me about **Kotlin, Jetpack Compose, Go, Spring Boot**
-- 📫 Reach me at **shubhambind2004@gmail.com**
-- 🌐 Portfolio: [shubhambind.com](https://shubhambind.com)
+A desktop agent for Windows that asks before it acts and can undo what it did. It's an early preview: it sorts your Downloads folder once you approve the list, and plans other tasks with a model you choose.
 
----
+Built with Rust, Tauri and React.
 
-## 🚀 Projects
+<br clear="both">
 
-| Project | Description | Stack |
-|---|---|---|
-| [**SkillSwap**](https://github.com/Versus04) | Peer-to-peer skill exchange — Go REST API + Kotlin Android client (MVVM, Hilt, Proto DataStore) | Go · Kotlin · Compose · Hilt |
-| [**SentinelDB**](https://github.com/Versus04) | Concurrent KV store with lock-free reads, WAL & crash recovery | C++17 · Concurrency |
-| [**SplitShare**](https://github.com/Versus04) | Serverless expense-splitting app with real-time GraphQL subscriptions | Kotlin · AWS AppSync · DynamoDB |
-| [**Web Crawler**](https://github.com/Versus04) | Go crawler with goroutine pools + TF-IDF ranked search engine | Go · Goroutines · TF-IDF |
+<a href="https://sleeve.shubhambind.website">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/sleeve-night.webp">
+    <img src="art/sleeve-day.webp" align="left" width="36%" alt="An easel and a record player on a floating island">
+  </picture>
+</a>
 
----
+### [Sleeve](https://sleeve.shubhambind.website)
 
-## 🛠 Tech Stack
+Turns a song into a painting you can print. It scores the lyrics for mood, energy and repetition, then picks the brush, colours and layout to match. There are no AI models inside, only rules, maths and word lists.
 
-**Primary Languages**
-`Kotlin` `Go` `Java` `C++17`
+Built with JavaScript, WebGL2 and GLSL.
 
-**Android**
-`Jetpack Compose` `MVVM` `Hilt` `Retrofit` `Room` `Proto DataStore` `Android SDK`
+<br clear="both">
 
-**Backend & Cloud**
-`Spring Boot` `REST APIs` `AWS` `DynamoDB` `PostgreSQL`
+<a href="https://github.com/Versus04/grab-pic">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/grabpic-night.webp">
+    <img src="art/grabpic-day.webp" align="right" width="36%" alt="A giant camera on a floating island, with photos beside it">
+  </picture>
+</a>
 
-**Tools**
-`Git` `Linux` `IntelliJ` `Android Studio`
+### [GrabPic](https://github.com/Versus04/grab-pic)
 
----
+A live face recognition platform. Upload a batch of images, then match faces in real time. It handled over 100 real images on its first day.
 
-## 📊 GitHub Stats
+Built with Go, AWS Rekognition and Amazon S3.
 
-![Shubham's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Versus04&show_icons=true&locale=en&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=Versus04&show_icons=true&locale=en&layout=compact&theme=tokyonight)
+<br clear="both">
 
----
+<a href="https://shubhambind.website/#sentineldb">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/sentineldb-night.webp">
+    <img src="art/sentineldb-day.webp" align="left" width="36%" alt="A database tower behind a stone wall on a floating island">
+  </picture>
+</a>
 
-## 🔗 Connect
+### [SentinelDB](https://shubhambind.website/#sentineldb)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-shubhambind.com-1F4E79)](https://shubhambind.com)
-[![Email](https://img.shields.io/badge/Email-shubhambind2004%40gmail.com-1e4620)](mailto:shubhambind2004@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Versus04-24292e)](https://github.com/Versus04)
-    
+A concurrent key-value store written from scratch, with a write-ahead log, LSM-tree storage with compaction, and snapshot recovery. It serves about 9,100 GETs per second under load, with 100 clients in parallel.
+
+Built with C++17 and TCP sockets.
+
+<br clear="both">
+
+<a href="https://shubhambind.website/#splitshare">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/splitshare-night.webp">
+    <img src="art/splitshare-day.webp" align="right" width="36%" alt="Four friends sharing a meal on a floating island">
+  </picture>
+</a>
+
+### [SplitShare](https://shubhambind.website/#splitshare)
+
+A serverless backend for sharing expenses in real time. A graph algorithm works out who owes whom, and cuts the number of settlement payments by about 60%.
+
+Built with AWS AppSync, DynamoDB, Lambda and Kotlin.
+
+<br clear="both">
+
+## Smaller things
+
+- **[situp](https://github.com/Versus04/situp)** is a concurrent web crawler in Go, with a TF-IDF search engine on top.
+- **[TinyDB](https://github.com/Versus04/TinyDB)** is an in-memory SQL database in C++, with its own parser.
+
+## What I use
+
+**Languages:** Go, Python, C++17, SQL, Kotlin, Java\
+**Databases:** PostgreSQL, MySQL, DynamoDB, Firestore, SQLite\
+**Cloud:** Lambda, S3, API Gateway, AppSync, Cognito\
+**Delivery:** Docker, CI/CD, Linux
+
+I'm certified in AWS Cloud Practitioner (CLF-C02) and Azure AI Fundamentals (AI-900).
