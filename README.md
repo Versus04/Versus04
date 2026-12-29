@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-I'm a backend developer in India. I build the parts of software most people never see: the databases, the APIs and the infrastructure that keeps everything running. I'm open to new opportunities.
+I'm a backend developer in India. I build the parts of software most people never see: the databases, the APIs and the infrastructure that keeps everything running.
 
 **[Explore the islands](https://shubhambind.website)**&nbsp;&nbsp;&nbsp; **[Email me](mailto:shubhambind2004@gmail.com)**&nbsp;&nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/shubham-bind-607404248)**
 
