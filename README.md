@@ -11,6 +11,21 @@ I'm a backend developer in India. I build the parts of software most people neve
 
 <br>
 
+<a href="https://doze.shubhambind.website">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/doze-night.webp">
+    <img src="art/doze-day.webp" align="left" width="36%" alt="A house on a floating island, with some blinds down and a cat asleep on the roof">
+  </picture>
+</a>
+
+### [Doze](https://doze.shubhambind.website)
+
+Runs web apps in containers on one small server. Apps nobody visits go to sleep to free their memory, and the next visitor wakes them. New versions take over without dropping a request: none failed out of 426,312 in 60 test deploys. The link opens a demo with made-up apps.
+
+Built with Go, Docker, SQLite and Caddy.
+
+<br clear="both">
+
 <a href="https://github.com/Versus04/Tandem">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="art/tandem-night.webp">
